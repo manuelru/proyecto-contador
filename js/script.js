@@ -6,3 +6,4 @@ btnAumentar.addEventListener('click', () => {
     contador++;
     spanNumero.textContent = contador;
 });
+<button id="btn-reset">Resetear</button>
