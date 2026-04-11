@@ -1,9 +1,14 @@
 let contador = 0;
 const spanNumero = document.getElementById('numero');
 const btnAumentar = document.getElementById('btn-aumentar');
+const btnReset = document.getElementById('btn-reset');
 
 btnAumentar.addEventListener('click', () => {
     contador++;
     spanNumero.textContent = contador;
 });
-<button id="btn-reset">Resetear</button>
+
+btnReset.addEventListener('click', () => {
+    contador = 0;
+    spanNumero.innerText = contador;
+});
